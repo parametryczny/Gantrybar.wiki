@@ -7,6 +7,7 @@ Gantry to lokalny monitor floty drukarek 3D (Bambu Lab, Klipper/Moonraker, Prusa
 
 - **[[Instalacja]]**: pobranie i uruchomienie na macOS, Windows i Linux.
 - **[[Dodawanie drukarek]]**: Bambu, Klipper/Moonraker, Prusa, Snapmaker (skanowanie, kody dostępu).
+- **[[Przyciski i interfejs]]**: co robi każdy przycisk w nagłówku, na karcie i w Szczegółach.
 
 ## Funkcje
 
