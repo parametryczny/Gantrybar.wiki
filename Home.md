@@ -1,35 +1,32 @@
-# Gantry, wiki
+# Gantry Wiki — Polski / English
 
-Gantry to lokalny monitor floty drukarek 3D (Bambu Lab, Klipper/Moonraker, Prusa, Snapmaker) na
-**macOS, Windows i Linux**. Działa bez chmury i bez logowania, siedzi w pasku/zasobniku systemowym.
+Gantry to lokalny monitor drukarek 3D z opcjonalnymi narzędziami farmy, magazynem filamentów i panelem na własnym hostingu.
 
-## Start
+Gantry is a local 3D-printer monitor with optional Farm tools, filament inventory and a dashboard on your own hosting.
 
-- **[[Instalacja]]**: pobranie i uruchomienie na macOS, Windows i Linux.
-- **[[Dodawanie drukarek]]**: Bambu, Klipper/Moonraker, Prusa, Snapmaker (skanowanie, kody dostępu).
-- **[[Przyciski i interfejs]]**: co robi każdy przycisk w nagłówku, na karcie i w Szczegółach.
+Dokumentacja Gantry 0.14.0 dla macOS, Windows i Linux. Przewodniki opisują wspólny zakres funkcji; tryb LITE ogranicza aplikację do podglądu stanu.
 
-## Funkcje
+Gantry 0.14.0 documentation for macOS, Windows and Linux. The guides describe a shared feature set; LITE mode limits the app to status monitoring.
 
-- **[[Spoolbase]]**: magazyn filamentów i fizyczne rolki: dodawanie, oznaczanie rolek, gramy,
-  odejmowanie po wydruku.
-- **[[Szczegóły i kamera]]**: widok Szczegóły (wykres, wentylatory, prędkość) i podgląd kamery.
-- **[[Serwer WWW i synchronizacja]]**: podgląd floty w przeglądarce i sync między komputerami.
-- **[[Automations]]**: automatyzacje i sterowanie (wyzwalacze, akcje, komendy, skrypty).
+## Przewodniki / Guides
 
-## Zaufanie i wsparcie
+**Podgląd 0.14.0 — wersja w rozwoju. / 0.14.0 preview — in development.**
 
-- **[[Prywatność i bezpieczeństwo]]**: co gdzie wędruje, magazyn sekretów, kill-switch skryptów.
-- **[[Rozwiązywanie problemów]]**: najczęstsze problemy i ich rozwiązania (FAQ).
-- **[[Kiosk i budowanie]]**: tryb warsztatowy na Raspberry Pi i budowanie ze źródeł.
+| Polski | English |
+| --- | --- |
+| [Instalacja i aktualizacja](https://github.com/parametryczny/Gantrybar/wiki/Installation-PL) | [Installation and updates](https://github.com/parametryczny/Gantrybar/wiki/Installation-EN) |
+| [Pierwsze uruchomienie](https://github.com/parametryczny/Gantrybar/wiki/Getting-started-PL) | [Getting started](https://github.com/parametryczny/Gantrybar/wiki/Getting-started-EN) |
+| [Basic, Modern i LITE](https://github.com/parametryczny/Gantrybar/wiki/Appearance-and-LITE-PL) | [Basic, Modern and LITE](https://github.com/parametryczny/Gantrybar/wiki/Appearance-and-LITE-EN) |
+| [Ustawienia i narzędzia drukarki](https://github.com/parametryczny/Gantrybar/wiki/Printer-tools-PL) | [Printer settings and tools](https://github.com/parametryczny/Gantrybar/wiki/Printer-tools-EN) |
+| [Farma i kolejka](https://github.com/parametryczny/Gantrybar/wiki/Farm-PL) | [Farm and queue](https://github.com/parametryczny/Gantrybar/wiki/Farm-EN) |
+| [Magazyn, rolki i etykiety](https://github.com/parametryczny/Gantrybar/wiki/Spoolbase-PL) | [Inventory, rolls and labels](https://github.com/parametryczny/Gantrybar/wiki/Spoolbase-EN) |
+| [Energia, koszty i eksport](https://github.com/parametryczny/Gantrybar/wiki/Energy-and-reports-PL) | [Energy, costs and exports](https://github.com/parametryczny/Gantrybar/wiki/Energy-and-reports-EN) |
+| [LAN i własny hosting](https://github.com/parametryczny/Gantrybar/wiki/Web-dashboard-PL) | [LAN and own hosting](https://github.com/parametryczny/Gantrybar/wiki/Web-dashboard-EN) |
+| [Vision i dane do oceny](https://github.com/parametryczny/Gantrybar/wiki/Gantry-Vision-PL) | [Vision and evaluation data](https://github.com/parametryczny/Gantrybar/wiki/Gantry-Vision-EN) |
+| [Konserwacja i serwis](https://github.com/parametryczny/Gantrybar/wiki/Maintenance-PL) | [Maintenance & service](https://github.com/parametryczny/Gantrybar/wiki/Maintenance-EN) |
+| [Rozwiązywanie problemów](https://github.com/parametryczny/Gantrybar/wiki/Troubleshooting-PL) | [Troubleshooting](https://github.com/parametryczny/Gantrybar/wiki/Troubleshooting-EN) |
+| [Telegram i powiadomienia](https://github.com/parametryczny/Gantrybar/wiki/Telegram-PL) | [Telegram and notifications](https://github.com/parametryczny/Gantrybar/wiki/Telegram-EN) |
+| [Monitoring SLA i Fiberpunk](https://github.com/parametryczny/Gantrybar/wiki/SLA-monitoring-PL) | [SLA and Fiberpunk monitoring](https://github.com/parametryczny/Gantrybar/wiki/SLA-monitoring-EN) |
+| [Sieć drukarek](https://github.com/parametryczny/Gantrybar/wiki/Printer-network-PL) | [Printer network](https://github.com/parametryczny/Gantrybar/wiki/Printer-network-EN) |
 
-## Skrót: co potrafi Gantry
-
-- podgląd floty: stan, postęp, warstwy, ETA, temperatury (dysza / stół / komora), sloty AMS/EXT,
-- **Szczegóły** drukarki: wykres temperatur, wentylatory, prędkość, średnica dyszy, kamera na żywo,
-- **Spoolbase**: katalog filamentów + fizyczne rolki z wagą, odejmowanie zużycia po wydruku,
-- **podgląd floty w przeglądarce** (LAN, tylko do odczytu) i **synchronizacja** między komputerami,
-- **automatyzacje** ze sterowaniem drukarką.
-
-Kody dostępu do drukarek trzymane są w bezpiecznym magazynie systemu i nigdy nie są wysyłane na
-zewnątrz ani w synchronizacji.
+[Repozytorium / Repository](https://github.com/parametryczny/Gantrybar) · [Wydania / Releases](https://github.com/parametryczny/Gantrybar/releases) · [Wsparcie / Support](https://buycoffee.to/parametryczny)
